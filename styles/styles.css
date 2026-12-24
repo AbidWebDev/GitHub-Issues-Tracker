@@ -1,0 +1,13 @@
+*{
+     font-family: "Geist", sans-serif;
+}
+
+.sceond-color{
+    color: #64748B;
+}
+
+.active{
+    background-color:#422AD5 ;
+    color: white;
+}
+

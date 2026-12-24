@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" [data-theme="light" ] { --bg-color: #F8FAFC;}>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | GitHub Issues Tracker</title>
+    <!-- tailwind and daisyui -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- font awsame -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+    <header class="bg-white">
+        <section class="navber-container border-b-1">
+            <div class=" flex justify-between py-4 px-3 items-center">
+                <div class="flex items-center space-x-2">
+                    <img class="h-[36px] w-[37px]" src="assets/github-logo.png" alt="">
+                    <h2 class="font-bold text-xl">GitHub Issues Tracker</h2>
+                </div>
+                <div class="">
+                    <div class="join">
+                        <div>
+                            <label class="input validator join-item">
+                                <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                                    <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none"
+                                        stroke="currentColor">
+                                        <circle cx="11" cy="11" r="8"></circle>
+                                        <path d="m21 21-4.3-4.3"></path>
+                                    </g>
+                                </svg>
+                                <input id="search-input" type="text" placeholder="Search issues..." required />
+                            </label>
+                        </div>
+                        <button id="search-btn" class="btn btn-primary join-item">Search</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main class="w-11/12 mx-auto">
+
+        <section class="counting-section">
+            <div class="shadow-[0_0_15px_rgba(0,0,0,0.08)] mt-5 py-5 rounded-xl bg-white px-5 space-x-5 flex items-center justify-between">
+                <div class="flex space-x-3">
+                    <div class="w-12">
+                        <img class="w-12" src="assets/Aperture.png" alt="">
+                    </div>
+                    <div class="">
+                        <h3 class="text-2xl font-bold" id="total-count">0</h3>
+                        <p class="sceond-color">Track and manage your project issues</p>
+                    </div>
+                </div>
+                <div class="">
+                    <ul class="list-disc pl-5 w-fit mx-auto flex gap-4">
+                        <li class="marker:text-green-800 marker:text-2xl">open</li>
+                        <li class="marker:text-[#A855F6] marker:text-2xl text-center ml-5">closed</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <div class="shadow-[0_0_15px_rgba(0,0,0,0.08)] mt-5 py-5 rounded-xl bg-white px-5 space-x-5">
+                <button onclick="showOnly('all-btn')" onclick="displyALLissues()" id="all-btn" class="btn btn-soft btn-primary active-btn">All</button>
+                <button onclick="showOnly('open-btn')" id="open-btn" class="btn btn-soft btn-primary active-btn">Open</button>
+                <button onclick="showOnly('close-btn')" id="close-btn" class="btn btn-soft btn-primary active-btn">Closed</button>
+            </div>
+
+            <div id="all-container" class="grid md:grid-cols-3 gap-5 items-stretch  grid-cols-2"></div>
+
+
+            <div id="open-container" class="grid md:grid-cols-4 gap-3 grid-cols-2"></div>
+        </section>
+        
+        <section class="modal-container">
+            <!-- Open the modal using ID.showModal() method -->
+            <!-- <button class="btn" onclick="my_modal_1.showModal()">open modal</button> -->
+            <dialog id="my_modal" class="modal">
+                <div class="modal-box">
+                   <div id="modal-container"></div>
+                    <div class="modal-action">
+                        <form method="dialog">
+                            <!-- if there is a button in form, it will close the modal -->
+                            <button class="btn btn-outline btn-primary">Close</button>
+                        </form>
+                    </div>
+                </div>
+            </dialog>
+        </section>
+
+    </main>
+
+
+
+    <script src="script/home.js"></script>
+</body>
+
+</html>

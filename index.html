@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | GitHub Issues Tracker</title>
+    <!-- tailwind and daisyui -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- font awsame -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body>
+    <section class="login-page w-3/10 mx-auto py-10 px-5 my-10 rounded-xl shadow-2xl">
+        <div class="flex justify-center">
+            <div class="items-center justify-center text-center space-y-2">
+                <div class="flex justify-center">
+                    <img class="" src="assets/github-logo.png" alt="">
+                </div>
+                <h2 class="text-2xl font-bold">GitHub Issues Tracker</h2>
+                <p class="sceond-color">Sign in to manage your issues</p>
+            </div>
+        </div>
+
+        <div class="">
+            <fieldset class="fieldset p-4">
+
+                <label class="label">Username</label>
+                <input id="user-input" type="text" class="input" placeholder="Enter Username" />
+                <p class="text-[#4A00FF]">Default: admin</p>
+
+                <label class="label">Password</label>
+                <input id="usar-pass" type="password" class="input" placeholder="Password" />
+                <p class="text-[#4A00FF]">Default: admin123</p>
+
+                <button id="login-btn" class="btn btn-primary mt-4">Sign In</button>
+            </fieldset>
+        </div>
+
+        <div class="text-center">
+            <div class="flex items-center gap-3 mb-5">
+                <div class="flex-1 border-t border-gray-300"></div>
+
+                <span class="text-gray-800 font-semibold">OR</span>
+
+                <div class="flex-1 border-t border-gray-300"></div>
+            </div>
+
+            
+            <p class="sceond-color mb-5">Demo Credentials</p>
+            <div class="bg-[#F8FAFC] py-5 rounded-xl">
+            <p class=""><span class="font-bold">Username:</span> admin <br>
+                <span class="font-bold">Password:</span> admin123</p>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="script/login.js"></script>
+</body>
+
+</html>
